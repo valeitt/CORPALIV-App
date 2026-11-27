@@ -82,7 +82,20 @@ app/src/main/java/com/example/corpaliv/
 
 ## Ejecutar
 
-### 1. Levantar el backend
+### Forma fácil: `INICIAR.bat`
+
+Desde la raíz de `CORPALIV-App`, haz doble clic en `INICIAR.bat`. El script:
+
+- Detecta automáticamente el JBR de Android Studio y el SDK de Android.
+- Clona `CORPALIV-Backend` si no está al lado de esta carpeta.
+- Crea `corpaliv-mysql` y las tres bases de datos si no existen.
+- Levanta los 4 servicios con `docker compose up -d --build`.
+- Carga el usuario administrador y los datos de prueba con `semilla.sql` si aún no existen.
+- Compila e instala el APK en el emulador.
+
+Necesitas **Docker Desktop abierto** y un **emulador encendido**. Funciona igual en esta PC que en otra.
+
+### 1. Levantar el backend manualmente
 
 En el repositorio `CORPALIV-Backend`:
 
