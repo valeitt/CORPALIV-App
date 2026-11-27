@@ -148,6 +148,9 @@ if errorlevel 1 (
     echo   No hay emulador conectado. Enciendelo desde Android Studio y vuelve a hacer doble clic.
     goto :error
 )
+echo   Redirigiendo localhost:8080 al emulador...
+"%ADB%" reverse tcp:8080 tcp:8080
+if errorlevel 1 goto :error
 pushd "%APP%"
 call gradlew.bat assembleDebug --no-daemon
 if errorlevel 1 goto :error

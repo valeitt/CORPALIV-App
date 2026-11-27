@@ -76,7 +76,7 @@ app/src/main/java/com/example/corpaliv/
 - JDK compatible (se usó el JBR de Android Studio)
 - Backend CORPALIV corriendo en Docker
 
-> La app usa `http://10.0.2.2:8080/`, que es como el emulador ve el `localhost` de la máquina. El Manifest habilita `android:usesCleartextTraffic="true"` para permitir HTTP en el emulador.
+> La app usa `http://localhost:8080/`. `INICIAR.bat` ejecuta `adb reverse tcp:8080 tcp:8080` para que el `localhost` del emulador apunte al `localhost` de la máquina. El Manifest habilita `android:usesCleartextTraffic="true"` para permitir HTTP.
 
 ---
 
@@ -87,6 +87,7 @@ app/src/main/java/com/example/corpaliv/
 Desde la raíz de `CORPALIV-App`, haz doble clic en `INICIAR.bat`. El script:
 
 - Detecta automáticamente el JBR de Android Studio y el SDK de Android.
+- Configura `adb reverse tcp:8080 tcp:8080` para que la app alcance el backend.
 - Clona `CORPALIV-Backend` si no está al lado de esta carpeta.
 - Crea `corpaliv-mysql` y las tres bases de datos si no existen.
 - Levanta los 4 servicios con `docker compose up -d --build`.

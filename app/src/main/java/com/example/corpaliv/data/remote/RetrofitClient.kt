@@ -7,8 +7,8 @@ import retrofit2.converter.gson.GsonConverterFactory
 
 object RetrofitClient {
 
-    // 10.0.2.2 es el localhost de la máquina vista desde el emulador Android.
-    private const val BASE_URL = "http://10.0.2.2:8080/"
+    // adb reverse redirige el localhost del emulador al localhost de la PC.
+    private const val BASE_URL = "http://localhost:8080/"
 
     private val client: OkHttpClient by lazy {
         OkHttpClient.Builder()

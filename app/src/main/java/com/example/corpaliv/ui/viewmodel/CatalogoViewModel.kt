@@ -35,7 +35,7 @@ class CatalogoViewModel : ViewModel() {
                 historias.clear()
                 historias.addAll(CorpalivRepository.historias())
             } catch (e: Exception) {
-                error = "No se pudo cargar el catálogo. Verifica Docker en 10.0.2.2:8080."
+                error = "No se pudo cargar el catálogo. Verifica Docker en localhost:8080."
             } finally {
                 cargando = false
             }

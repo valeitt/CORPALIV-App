@@ -48,7 +48,7 @@ class AdminViewModel : ViewModel() {
                     "Error del servidor: HTTP ${e.code()}."
                 }
             } catch (e: Exception) {
-                error = "No se pudieron cargar los datos protegidos. Verifica Docker en 10.0.2.2:8080."
+                error = "No se pudieron cargar los datos protegidos. Verifica Docker en localhost:8080."
             } finally {
                 cargando = false
             }
@@ -78,7 +78,7 @@ class AdminViewModel : ViewModel() {
                     else -> "Error del servidor: HTTP ${e.code()}."
                 }
             } catch (e: Exception) {
-                accionError = "No se pudo actualizar. Verifica Docker en 10.0.2.2:8080."
+                accionError = "No se pudo actualizar. Verifica Docker en localhost:8080."
             } finally {
                 actualizandoId = null
             }

@@ -31,7 +31,7 @@ class ProgramasViewModel : ViewModel() {
                 programas.addAll(lista)
             } catch (e: Exception) {
                 error = "No se pudieron cargar los programas. " +
-                        "Verifica que Docker esté corriendo en 10.0.2.2:8080."
+                        "Verifica que Docker esté corriendo en localhost:8080."
             } finally {
                 cargando = false
             }

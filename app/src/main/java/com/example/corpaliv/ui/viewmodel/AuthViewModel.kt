@@ -84,7 +84,7 @@ class AuthViewModel(application: Application) : AndroidViewModel(application) {
                     error = "Correo o contraseña incorrectos."
                 }
             } catch (e: Exception) {
-                error = "No se pudo conectar con el servidor. Verifica Docker en 10.0.2.2:8080."
+                error = "No se pudo conectar con el servidor. Verifica Docker en localhost:8080."
             } finally {
                 cargando = false
             }
@@ -109,7 +109,7 @@ class AuthViewModel(application: Application) : AndroidViewModel(application) {
                     "Error del servidor: HTTP ${e.code()}."
                 }
             } catch (e: Exception) {
-                validacion = "No se pudo validar. Verifica Docker en 10.0.2.2:8080."
+                validacion = "No se pudo validar. Verifica Docker en localhost:8080."
             } finally {
                 validando = false
             }

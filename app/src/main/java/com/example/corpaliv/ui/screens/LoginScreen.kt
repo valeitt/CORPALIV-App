@@ -182,7 +182,6 @@ fun LoginScreen(
                         singleLine = true,
                         shape = RoundedCornerShape(14.dp),
                         label = { Text("Correo electrónico") },
-                        placeholder = { Text("admin@corpaliv.cl") },
                         keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Email),
                         colors = OutlinedTextFieldDefaults.colors(
                             focusedBorderColor = verde,
@@ -198,7 +197,6 @@ fun LoginScreen(
                         singleLine = true,
                         shape = RoundedCornerShape(14.dp),
                         label = { Text("Contraseña") },
-                        placeholder = { Text("Admin123!") },
                         visualTransformation = PasswordVisualTransformation(),
                         keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Password),
                         colors = OutlinedTextFieldDefaults.colors(
@@ -251,7 +249,7 @@ fun LoginScreen(
             verticalAlignment = Alignment.CenterVertically
         ) {
             Text(
-                text = "🔐 Conexión: http://10.0.2.2:8080",
+                text = "🔐 Conexión: http://localhost:8080",
                 color = textoSecundario,
                 fontSize = 12.sp
             )
